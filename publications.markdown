@@ -14,6 +14,11 @@ permalink: /publications/
 - **Authors:** **Pierluigi Cassotti**, Naomi Baes, Stefano De Pascale, Jáder Martins Camboim de Sá, Francesco Periti, Nick Haslam, Dirk Geeraerts, Nina Tahmasebi
 - **Conference/Workshop:** ACL (1)
 
+### [Investigating the Laws of Synonymy Evolution through a Fine-Grained Lemma-Based Framework.](https://aclanthology.org/2026.emnlp-main.2021/)
+- **Year:** 2026
+- **Authors:** Eduardo Calò, **Pierluigi Cassotti**, Stefano De Pascale, Nina Tahmasebi, Pablo Mosteiro
+- **Conference/Workshop:** EMNLP
+
 ### [Elections go bananas: A First Large-scale Multilingual Study of Pluralia Tantum using LLMs.](https://doi.org/10.18653/V1/2026.EACL-LONG.308)
 - **Year:** 2026
 - **Authors:** Elena Spaziani, Kamyar Zeinalipour, **Pierluigi Cassotti**, Nina Tahmasebi
