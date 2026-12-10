@@ -7,6 +7,10 @@ layout: home
 
 ![alt text](picture.jpeg "picture"){: width="200" }
 
-I am researcher at the Department of Philosophy, Linguistics, and Theory of Science (FLoV) at the University of Gothenburg. I am part of the RJ-funded 6-year research program [“Change is Key!”](https://www.changeiskey.org/), which develops cutting-edge computational methods to detect language change, with the aim of advancing the study of both contemporary and historical societies.
+I am a researcher at the Department of Philosophy, Linguistics, and Theory of Science (FLoV) at the University of Gothenburg.
 
-My research focuses on computational modeling of lexical semantics, particularly in the area of distributional semantics. I am specialized in the development and application of state-of-the-art computational models for the detection of lexical semantic change. I have contributed to the creation of widely used benchmarks and models that facilitate robust evaluation in the Lexical Semantic Change Detection area, which are now being adopted by the wider research community.
+I lead [MindShift](https://mindshiftresearch.github.io/) (Meaning Change in Mental Health Terminology and Its Impact on Human–AI Interaction), a research project funded by Riksbankens Jubileumsfond (RJ, 2027–2029). The project investigates how mental health terminology is used and interpreted across clinical and everyday contexts, how these interpretations vary across individuals, and to what extent language models can capture intended meanings and their affective significance.
+
+I am also part of the RJ-funded six-year research programme [Change is Key!](https://www.changeiskey.org/), which develops computational methods for detecting language change to advance our understanding of contemporary and historical societies.
+
+My research lies at the intersection of natural language processing, computational lexical semantics, and language change. I specialize in developing computational models and methodologies for detecting and characterizing lexical semantic change, with a particular focus on distributional semantics and contextualized language models. I have contributed to the development of widely used benchmarks and computational models for lexical semantic change detection. Through MindShift, I am extending this research towards understanding individual variation in meaning interpretation and its implications for human–AI interaction.
